@@ -1,49 +1,68 @@
 [
   {
-    "objectID": "about.html#个人简介",
-    "href": "about.html#个人简介",
-    "title": "pankid",
-    "section": "个人简介",
-    "text": "个人简介\npankid"
-  },
-  {
-    "objectID": "about.html#关注领域",
-    "href": "about.html#关注领域",
-    "title": "pankid",
-    "section": "关注领域",
-    "text": "关注领域\n社会学（Sociology）、经济学（Economics）"
-  },
-  {
-    "objectID": "about.html#兴趣技能",
-    "href": "about.html#兴趣技能",
-    "title": "pankid",
-    "section": "兴趣技能",
-    "text": "兴趣技能\n爱好风光摄影（Photography）\n数据分析（Data Analysis）\nPython、Stata、R、Markdown、Quarto"
-  },
-  {
-    "objectID": "about.html#个人经历",
-    "href": "about.html#个人经历",
-    "title": "pankid",
-    "section": "个人经历",
-    "text": "个人经历\n\n2025~至今：Work\n2021~2025：大学（University）\n2018~2021：高中（High school）"
-  },
-  {
-    "objectID": "codes.html",
-    "href": "codes.html",
-    "title": "Codes",
+    "objectID": "books.html",
+    "href": "books.html",
+    "title": "Books",
     "section": "",
-    "text": "Many of the links below will take you to content on GitHub (my github).\n\nlianxh：在 Stata 中快速搜索 lianxh.cn 推文并按指定格式输出\n\n连享会, 2020, ssc install lianxh：你想要的 Stata 都在这里\n连享会, 2023, 新版lianxh命令发布了！\n\nbdiff：组间系数差异检验\n\n李烨阳, 2023, Stata：自己动手做组间系数差异检验-bootstrap-bdiff.\n连玉君, 2020, Stata: 如何检验分组回归后的组间系数差异？.\n\nwinsor2：批量缩尾处理\n\n袁煜玲, 2021, winsor2：离群值和异常值的缩尾处理.\n\nihelp / wwwhelp\n\n连享会, 2024, ihelp: 快速打开Stata帮助文件PDF手册.\nChen Yongli, Lian Yujun*. Browse and cite Stata manuals easily: the wwwhelp command. Stata Journal, 2024, 24 (1): 161–168. -PDF-. 安装：ssc install ihelp, replace\n\ngetiref\n\n连玉君, 2024, getiref：快速获得文献的引文和PDF原文.\n\nsftt：双边随机边界模型\n\nLian Yujun, Chang Liu, Christopher F. Parmeter. Two-tier stochastic frontier analysis using Stata. Stata Journal, 2023, 23(1): 197-229. -Link-, -PDF-, Codes & Data, github. 安装：net install st0705.pkg, all replace\n\nhhi5：赫芬达尔指数\n\n连享会, 2020, Stata数据处理：赫芬达尔指数-(hhi5)-命令介绍\n\nxtbalance：非平衡面板 → 平衡面板\n\n吴雄, 2020, Stata数据处理：xtbalance-非平衡面板之转换.\n\n\n\n\n\n 回到顶部"
+    "text": "这些书稿是由我平时上课时的讲义整理而成的，尚未完稿。大家在阅读过程中，若发现错误或表述不妥之处，烦请邮件告知我，以便完善。我的邮箱：arlionn@163.com。",
+    "crumbs": [
+      "Books"
+    ]
   },
   {
-    "objectID": "gallery/pictures/小猫悟空.html",
-    "href": "gallery/pictures/小猫悟空.html",
-    "title": "小猫悟空",
+    "objectID": "books.html#stata",
+    "href": "books.html#stata",
+    "title": "Books",
+    "section": "Stata",
+    "text": "Stata\n\n连玉君，2025，Stata 101 | 课件下载\n\n观看配套视频：连享会视频课堂 | B 站",
+    "crumbs": [
+      "Books"
+    ]
+  },
+  {
+    "objectID": "books.html#python",
+    "href": "books.html#python",
+    "title": "Books",
+    "section": "Python",
+    "text": "Python\n\n连玉君, 2025, 数据分析与 Python 应用\n\n我教授的数据分析与经济决策课程的讲义，还很粗糙。",
+    "crumbs": [
+      "Books"
+    ]
+  },
+  {
+    "objectID": "books.html#quarto-book",
+    "href": "books.html#quarto-book",
+    "title": "Books",
+    "section": "Quarto book",
+    "text": "Quarto book\n\n连玉君，2025，quarto book。\n\n这本书介绍了如何使用 Quarto+Github，编写在线笔记和教程。你无须申请域名，只需下载我提供的模版，添加你自己的书稿或笔记内容，运行后通过 github pages 发布你的书稿。整个流程只需要几个小时的时间就可以搞定。\n\n\n \n\n\n主页 || 课程 || 视频 || 推文 || 资料",
+    "crumbs": [
+      "Books"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/p2/p2.html",
+    "href": "gallery/photography/p2/p2.html",
+    "title": "pankid’s Photography",
     "section": "",
-    "text": "喀纳斯捡了一只狸花小猫\n图片出处：\n赵翁失亭 焉知非福 又是被臭喵感动的一天\n图片可见img/小猫悟空\n\n\n\n表 1: 小猫悟空\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
+    "text": "回到顶部",
     "crumbs": [
       "Gallery",
-      "Pictures",
-      "小猫悟空"
+      "Photography",
+      "P2",
+      "pankid's Photography"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/p1/p1.html",
+    "href": "gallery/photography/p1/p1.html",
+    "title": "pankid’s Photography",
+    "section": "",
+    "text": "回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "P1",
+      "pankid's Photography"
     ]
   },
   {
@@ -60,30 +79,23 @@
     ]
   },
   {
-    "objectID": "gallery/photography/p1/荔滨大道.html",
-    "href": "gallery/photography/p1/荔滨大道.html",
-    "title": "南宁荔滨大道",
-    "section": "",
-    "text": "南宁荔滨大道\n拍摄于2026年10月3日。\n荔滨大道位于青秀区，照片可见 表 1。\n原图可见Photography/荔滨大道\n\n\n\n表 1: 荔滨大道\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "P1",
-      "南宁荔滨大道"
-    ]
-  },
-  {
-    "objectID": "gallery/photography/p2/p2.html",
-    "href": "gallery/photography/p2/p2.html",
-    "title": "pankid’s Photography",
+    "objectID": "gallery/pictures/pictures.html",
+    "href": "gallery/pictures/pictures.html",
+    "title": "Pictures",
     "section": "",
     "text": "回到顶部",
     "crumbs": [
       "Gallery",
-      "Photography",
-      "P2",
-      "pankid's Photography"
+      "Pictures",
+      "Pictures"
     ]
+  },
+  {
+    "objectID": "Q&A.html",
+    "href": "Q&A.html",
+    "title": "pankid",
+    "section": "",
+    "text": "回到顶部"
   },
   {
     "objectID": "publications.html#期刊论文",
@@ -106,16 +118,23 @@
     ]
   },
   {
-    "objectID": "posts/南宁市公园/南宁市公园.html",
-    "href": "posts/南宁市公园/南宁市公园.html",
-    "title": "南宁市公园list",
+    "objectID": "codes.html",
+    "href": "codes.html",
+    "title": "Codes",
     "section": "",
-    "text": "新秀公园\n南宁市江南公园\n金花茶公园\n邕江北岸公园\n邕江南岸江滨公园\n南宁市石门森林公园\n五象岭森林公园\n良凤江国家森林公园\n南宁市滨江公园\n五象湖公园\n花卉公园\n心圩江公园\n南宁市人民公园\n狮山公园\n南湖公园\n南宁青秀湖公园\n明月湖公园\n\n\n\n\n 回到顶部",
+    "text": "Many of the links below will take you to content on GitHub (my github).\n\nlianxh：在 Stata 中快速搜索 lianxh.cn 推文并按指定格式输出\n\n连享会, 2020, ssc install lianxh：你想要的 Stata 都在这里\n连享会, 2023, 新版lianxh命令发布了！\n\nbdiff：组间系数差异检验\n\n李烨阳, 2023, Stata：自己动手做组间系数差异检验-bootstrap-bdiff.\n连玉君, 2020, Stata: 如何检验分组回归后的组间系数差异？.\n\nwinsor2：批量缩尾处理\n\n袁煜玲, 2021, winsor2：离群值和异常值的缩尾处理.\n\nihelp / wwwhelp\n\n连享会, 2024, ihelp: 快速打开Stata帮助文件PDF手册.\nChen Yongli, Lian Yujun*. Browse and cite Stata manuals easily: the wwwhelp command. Stata Journal, 2024, 24 (1): 161–168. -PDF-. 安装：ssc install ihelp, replace\n\ngetiref\n\n连玉君, 2024, getiref：快速获得文献的引文和PDF原文.\n\nsftt：双边随机边界模型\n\nLian Yujun, Chang Liu, Christopher F. Parmeter. Two-tier stochastic frontier analysis using Stata. Stata Journal, 2023, 23(1): 197-229. -Link-, -PDF-, Codes & Data, github. 安装：net install st0705.pkg, all replace\n\nhhi5：赫芬达尔指数\n\n连享会, 2020, Stata数据处理：赫芬达尔指数-(hhi5)-命令介绍\n\nxtbalance：非平衡面板 → 平衡面板\n\n吴雄, 2020, Stata数据处理：xtbalance-非平衡面板之转换.\n\n\n\n\n\n 回到顶部"
+  },
+  {
+    "objectID": "posts/Nature/Nature.html",
+    "href": "posts/Nature/Nature.html",
+    "title": "Nature",
+    "section": "",
+    "text": "《Nature》\n\n\n\n\n 回到顶部",
     "crumbs": [
       "Blogs",
       "Posts",
-      "南宁市公园",
-      "南宁市公园list"
+      "Nature",
+      "Nature"
     ]
   },
   {
@@ -184,117 +203,72 @@
     ]
   },
   {
-    "objectID": "posts/blog.html",
-    "href": "posts/blog.html",
-    "title": "Welcome To My Blog",
+    "objectID": "about.html#个人简介",
+    "href": "about.html#个人简介",
+    "title": "pankid",
+    "section": "个人简介",
+    "text": "个人简介\npankid"
+  },
+  {
+    "objectID": "about.html#关注领域",
+    "href": "about.html#关注领域",
+    "title": "pankid",
+    "section": "关注领域",
+    "text": "关注领域\n社会学（Sociology）、经济学（Economics）"
+  },
+  {
+    "objectID": "about.html#兴趣技能",
+    "href": "about.html#兴趣技能",
+    "title": "pankid",
+    "section": "兴趣技能",
+    "text": "兴趣技能\n爱好风光摄影（Photography）和徒步（Hiking）\n数据分析（Data Analysis）\nPython、Stata、R、Markdown、Quarto、GIS"
+  },
+  {
+    "objectID": "about.html#个人经历",
+    "href": "about.html#个人经历",
+    "title": "pankid",
+    "section": "个人经历",
+    "text": "个人经历\n\n2025~至今：工作（Work）\n2021~2025：大学（University）\n2018~2021：高中（High school）"
+  },
+  {
+    "objectID": "assets/pre/index.html#拍日出",
+    "href": "assets/pre/index.html#拍日出",
+    "title": "Nikon出片",
+    "section": "1.1 拍日出",
+    "text": "1.1 拍日出\n日出前光线较弱，快门速度要慢，可能需要几秒甚至更长；日出时光线增强，快门速度可以加快到1/125s以上；日出后光线强烈，快门速度应提高到1/500s以上。\n点测光，对焦点可放在太阳边缘或下方的地平线上。\n\n黄金时间：日出前30分钟-日出后10分钟\n光圈: f8-f16（保证景深，全景清晰） 1\nISO: 100-400\n快门速度: 1/15-1/500s\n白平衡: 3000-7000K（根据光线调整，光线越强，白平衡调高）\n\n\n\n光圈、ISO和快门速度是摄影中最基本的三个参数，它们共同决定了照片的曝光和效果。选择合适的参数组合可以帮助你拍摄出理想的照片。\n小光圈，进光量越少，景深越深。"
+  },
+  {
+    "objectID": "assets/pre/index.html#拍日落",
+    "href": "assets/pre/index.html#拍日落",
+    "title": "Nikon出片",
+    "section": "1.2 拍日落",
+    "text": "1.2 拍日落\n\n光圈: f8-f16\nISO: 100-400\n快门速度: 1/200-1/30s\n白平衡: 3000-7000K（橘黄色调可将色温K值设置在5800-7000K）"
+  },
+  {
+    "objectID": "assets/pre/index.html#拍星空",
+    "href": "assets/pre/index.html#拍星空",
+    "title": "Nikon出片",
+    "section": "1.3 拍星空",
+    "text": "1.3 拍星空\n\nM档手动模式\n选择广角镜头，焦距35mm以下\n搭配稳固三脚架，对准银河方向\n光圈: f1.8（越大越好）\nISO: 800-6400\n快门速度: 15-30秒（300法则或400法则）\n白平衡：4000K\nMF手动对焦，对准夜空较亮的星星，调到无穷远，往回拉一点，调整到星星清晰\n关闭防抖\n关闭长时间曝光降噪\n关闭动态D-Lighting\n关闭高ISO降噪\n暗角控制选择高\n开启间隔拍摄，间隔时间要在快门速度基础上加2~3秒\n可选生成延时摄影视频"
+  },
+  {
+    "objectID": "assets/pre/index.html#先有个模特",
+    "href": "assets/pre/index.html#先有个模特",
+    "title": "Nikon出片",
+    "section": "2.1 先有个模特",
+    "text": "2.1 先有个模特"
+  },
+  {
+    "objectID": "posts/南宁市公园/南宁市公园.html",
+    "href": "posts/南宁市公园/南宁市公园.html",
+    "title": "南宁市公园list",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\n\n\n\n\n\n注记\n\n\n\nNote that there are five types of callouts, including: note, warning, important, tip, and caution.\n\n\n\n\n\n\n\n\n警告\n\n\n\nCallouts provide a simple way to attract attention, for example, to this warning.\n\n\n\n\n\n\n\n\n重要\n\n\n\nThis is an important callout. You can use callouts to highlight important information in your posts.\n\n\n\n\n\n\n\n\n提示\n\n\n\nThis is an example of a callout with a title.\n\n\n\n\n\n\n\n\n注意\n\n\n\n\n\nThis is an example of a ‘folded’ caution callout that can be expanded by the user. You can use collapse=\"true\" to collapse it by default or collapse=\"false\" to make a collapsible callout that is expanded by default.\n\n\n\n\n\n\n\nPython\n\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts.\n我很喜欢猫，我的头像就是一只猫，我想养一只像这样的猫。\n\n\n关于这只猫，还有其他的图片，可以在Pictures中查看。\n\n\n\n\n\n 回到顶部",
+    "text": "新秀公园\n南宁市江南公园\n金花茶公园\n邕江北岸公园\n邕江南岸江滨公园\n南宁市石门森林公园\n五象岭森林公园\n良凤江国家森林公园\n南宁市滨江公园\n五象湖公园\n花卉公园\n心圩江公园\n南宁市人民公园\n狮山公园\n南湖公园\n南宁青秀湖公园\n明月湖公园\n\n\n\n\n 回到顶部",
     "crumbs": [
       "Blogs",
       "Posts",
-      "Welcome To My Blog"
-    ]
-  },
-  {
-    "objectID": "books.html",
-    "href": "books.html",
-    "title": "Books",
-    "section": "",
-    "text": "这些书稿是由我平时上课时的讲义整理而成的，尚未完稿。大家在阅读过程中，若发现错误或表述不妥之处，烦请邮件告知我，以便完善。我的邮箱：arlionn@163.com。",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "books.html#stata",
-    "href": "books.html#stata",
-    "title": "Books",
-    "section": "Stata",
-    "text": "Stata\n\n连玉君，2025，Stata 101 | 课件下载\n\n观看配套视频：连享会视频课堂 | B 站",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "books.html#python",
-    "href": "books.html#python",
-    "title": "Books",
-    "section": "Python",
-    "text": "Python\n\n连玉君, 2025, 数据分析与 Python 应用\n\n我教授的数据分析与经济决策课程的讲义，还很粗糙。",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "books.html#quarto-book",
-    "href": "books.html#quarto-book",
-    "title": "Books",
-    "section": "Quarto book",
-    "text": "Quarto book\n\n连玉君，2025，quarto book。\n\n这本书介绍了如何使用 Quarto+Github，编写在线笔记和教程。你无须申请域名，只需下载我提供的模版，添加你自己的书稿或笔记内容，运行后通过 github pages 发布你的书稿。整个流程只需要几个小时的时间就可以搞定。\n\n\n \n\n\n主页 || 课程 || 视频 || 推文 || 资料",
-    "crumbs": [
-      "Books"
-    ]
-  },
-  {
-    "objectID": "help.html",
-    "href": "help.html",
-    "title": "pankid",
-    "section": "",
-    "text": "回到顶部"
-  },
-  {
-    "objectID": "index.html#我是谁",
-    "href": "index.html#我是谁",
-    "title": "pankid",
-    "section": "我是谁？",
-    "text": "我是谁？"
-  },
-  {
-    "objectID": "index.html#我从哪来",
-    "href": "index.html#我从哪来",
-    "title": "pankid",
-    "section": "我从哪来？",
-    "text": "我从哪来？"
-  },
-  {
-    "objectID": "index.html#我到哪去",
-    "href": "index.html#我到哪去",
-    "title": "pankid",
-    "section": "我到哪去？",
-    "text": "我到哪去？"
-  },
-  {
-    "objectID": "index.html#你好",
-    "href": "index.html#你好",
-    "title": "pankid",
-    "section": "你好",
-    "text": "你好\n你好你好你好你好你好"
-  },
-  {
-    "objectID": "index.html#你好-1",
-    "href": "index.html#你好-1",
-    "title": "pankid",
-    "section": "你好",
-    "text": "你好\n你好你好你好你好你好"
-  },
-  {
-    "objectID": "index.html#你好-2",
-    "href": "index.html#你好-2",
-    "title": "pankid",
-    "section": "你好",
-    "text": "你好\n你好你好你好你好你好"
-  },
-  {
-    "objectID": "posts/Nature/Nature.html",
-    "href": "posts/Nature/Nature.html",
-    "title": "Nature",
-    "section": "",
-    "text": "《Nature》\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Blogs",
-      "Posts",
-      "Nature",
-      "Nature"
+      "南宁市公园",
+      "南宁市公园list"
     ]
   },
   {
@@ -363,32 +337,77 @@
     ]
   },
   {
-    "objectID": "assets/pre/index.html#拍日出",
-    "href": "assets/pre/index.html#拍日出",
-    "title": "Nikon出片",
-    "section": "1.1 拍日出",
-    "text": "1.1 拍日出\n日出前光线较弱，快门速度要慢，可能需要几秒甚至更长；日出时光线增强，快门速度可以加快到1/125s以上；日出后光线强烈，快门速度应提高到1/500s以上。\n点测光，对焦点可放在太阳边缘或下方的地平线上。\n\n黄金时间：日出前30分钟-日出后10分钟\n光圈: f8-f16（保证景深，全景清晰） 1\nISO: 100-400\n快门速度: 1/15-1/500s\n白平衡: 3000-7000K（根据光线调整，光线越强，白平衡调高）\n\n\n\n光圈、ISO和快门速度是摄影中最基本的三个参数，它们共同决定了照片的曝光和效果。选择合适的参数组合可以帮助你拍摄出理想的照片。\n小光圈，进光量越少，景深越深。"
+    "objectID": "posts/blog.html",
+    "href": "posts/blog.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\n\n\n\n\n\n注记\n\n\n\nNote that there are five types of callouts, including: note, warning, important, tip, and caution.\n\n\n\n\n\n\n\n\n警告\n\n\n\nCallouts provide a simple way to attract attention, for example, to this warning.\n\n\n\n\n\n\n\n\n重要\n\n\n\nThis is an important callout. You can use callouts to highlight important information in your posts.\n\n\n\n\n\n\n\n\n提示\n\n\n\nThis is an example of a callout with a title.\n\n\n\n\n\n\n\n\n注意\n\n\n\n\n\nThis is an example of a ‘folded’ caution callout that can be expanded by the user. You can use collapse=\"true\" to collapse it by default or collapse=\"false\" to make a collapsible callout that is expanded by default.\n\n\n\n\n\n\n\nPython\n\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts.\n我很喜欢猫，我的头像就是一只猫，我想养一只像这样的猫。\n\n\n关于这只猫，还有其他的图片，可以在Pictures中查看。\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Blogs",
+      "Posts",
+      "Welcome To My Blog"
+    ]
   },
   {
-    "objectID": "assets/pre/index.html#拍日落",
-    "href": "assets/pre/index.html#拍日落",
-    "title": "Nikon出片",
-    "section": "1.2 拍日落",
-    "text": "1.2 拍日落\n\n光圈: f8-f16\nISO: 100-400\n快门速度: 1/200-1/30s\n白平衡: 3000-7000K（橘黄色调可将色温K值设置在5800-7000K）"
+    "objectID": "help.html",
+    "href": "help.html",
+    "title": "pankid",
+    "section": "",
+    "text": "回到顶部"
   },
   {
-    "objectID": "assets/pre/index.html#拍星空",
-    "href": "assets/pre/index.html#拍星空",
-    "title": "Nikon出片",
-    "section": "1.3 拍星空",
-    "text": "1.3 拍星空\n\nM档手动模式\n选择广角镜头，焦距35mm以下\n搭配稳固三脚架，对准银河方向\n光圈: f1.8（越大越好）\nISO: 800-6400\n快门速度: 15-30秒（300法则或400法则）\n白平衡：4000K\nMF手动对焦，对准夜空较亮的星星，调到无穷远，往回拉一点，调整到星星清晰\n关闭防抖\n关闭长时间曝光降噪\n关闭动态D-Lighting\n关闭高ISO降噪\n暗角控制选择高\n开启间隔拍摄，间隔时间要在快门速度基础上加2~3秒\n可选生成延时摄影视频"
+    "objectID": "index.html#我是谁",
+    "href": "index.html#我是谁",
+    "title": "pankid",
+    "section": "我是谁？",
+    "text": "我是谁？"
   },
   {
-    "objectID": "assets/pre/index.html#先有个模特",
-    "href": "assets/pre/index.html#先有个模特",
-    "title": "Nikon出片",
-    "section": "2.1 先有个模特",
-    "text": "2.1 先有个模特"
+    "objectID": "index.html#我从哪来",
+    "href": "index.html#我从哪来",
+    "title": "pankid",
+    "section": "我从哪来？",
+    "text": "我从哪来？"
+  },
+  {
+    "objectID": "index.html#我到哪去",
+    "href": "index.html#我到哪去",
+    "title": "pankid",
+    "section": "我到哪去？",
+    "text": "我到哪去？"
+  },
+  {
+    "objectID": "index.html#你好",
+    "href": "index.html#你好",
+    "title": "pankid",
+    "section": "你好",
+    "text": "你好\n你好你好你好你好你好"
+  },
+  {
+    "objectID": "index.html#你好-1",
+    "href": "index.html#你好-1",
+    "title": "pankid",
+    "section": "你好",
+    "text": "你好\n你好你好你好你好你好"
+  },
+  {
+    "objectID": "index.html#你好-2",
+    "href": "index.html#你好-2",
+    "title": "pankid",
+    "section": "你好",
+    "text": "你好\n你好你好你好你好你好"
+  },
+  {
+    "objectID": "gallery/pictures/小猫悟空.html",
+    "href": "gallery/pictures/小猫悟空.html",
+    "title": "小猫悟空",
+    "section": "",
+    "text": "喀纳斯捡了一只狸花小猫\n图片出处：\n赵翁失亭 焉知非福 又是被臭喵感动的一天\n图片可见img/小猫悟空\n\n\n\n表 1: 小猫悟空\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Pictures",
+      "小猫悟空"
+    ]
   },
   {
     "objectID": "gallery/photography/photography.html",
@@ -415,16 +434,16 @@
     ]
   },
   {
-    "objectID": "gallery/photography/p1/p1.html",
-    "href": "gallery/photography/p1/p1.html",
-    "title": "pankid’s Photography",
+    "objectID": "gallery/photography/p1/荔滨大道.html",
+    "href": "gallery/photography/p1/荔滨大道.html",
+    "title": "南宁荔滨大道",
     "section": "",
-    "text": "回到顶部",
+    "text": "南宁荔滨大道\n拍摄于2026年10月3日。\n荔滨大道位于青秀区，照片可见 表 1。\n原图可见Photography/荔滨大道\n\n\n\n表 1: 荔滨大道\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
     "crumbs": [
       "Gallery",
       "Photography",
       "P1",
-      "pankid's Photography"
+      "南宁荔滨大道"
     ]
   },
   {
@@ -438,24 +457,5 @@
       "Videos",
       "Videos"
     ]
-  },
-  {
-    "objectID": "gallery/pictures/pictures.html",
-    "href": "gallery/pictures/pictures.html",
-    "title": "Pictures",
-    "section": "",
-    "text": "回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Pictures",
-      "Pictures"
-    ]
-  },
-  {
-    "objectID": "Q&A.html",
-    "href": "Q&A.html",
-    "title": "pankid",
-    "section": "",
-    "text": "回到顶部"
   }
 ]

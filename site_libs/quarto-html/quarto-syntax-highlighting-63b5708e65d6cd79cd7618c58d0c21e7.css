@@ -33,10 +33,6 @@
 
 /* other quarto variables */
 :root {
-  --quarto-font-monospace: "Source Code Pro", monospace;
-}
-
-:root {
   --quarto-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
@@ -237,4 +233,4 @@ code span.wa {
   content: "</";
 }
 
-/*# sourceMappingURL=54fb9fd7747cb504205b9debad569a12.css.map */
+/*# sourceMappingURL=054cc16b9e9817627be6994582d2ffb5.css.map */
