@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>pankid</title>
+<link>https://pankid.github.io/</link>
+<atom:link href="https://pankid.github.io/index.xml" rel="self" type="application/rss+xml"/>
+<description>pankid的个人网站</description>
+<image>
+<url>https://pankid.github.io/images/wukong5.jpeg</url>
+<title>pankid</title>
+<link>https://pankid.github.io/</link>
+</image>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Thu, 15 Oct 2026 11:00:00 GMT</lastBuildDate>
+<item>
+  <title>{B4F502887207:/posts/Nature/Nature.html}</title>
+  <dc:creator>pankid </dc:creator>
+  <link>https://pankid.github.io/posts/Nature/Nature.html</link>
+  <description>{B4F502887207:/posts/Nature/Nature.html}</description>
+  <category>nature</category>
+  <guid>https://pankid.github.io/posts/Nature/Nature.html</guid>
+  <pubDate>Thu, 15 Oct 2026 11:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>{B4F502887207:/posts/猫狗日记/猫.html}</title>
+  <dc:creator>pankid </dc:creator>
+  <link>https://pankid.github.io/posts/猫狗日记/猫.html</link>
+  <description>{B4F502887207:/posts/猫狗日记/猫.html}</description>
+  <category>cat</category>
+  <guid>https://pankid.github.io/posts/猫狗日记/猫.html</guid>
+  <pubDate>Mon, 05 Oct 2026 11:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>{B4F502887207:/posts/猫狗日记/狗.html}</title>
+  <dc:creator>pankid </dc:creator>
+  <link>https://pankid.github.io/posts/猫狗日记/狗.html</link>
+  <description>{B4F502887207:/posts/猫狗日记/狗.html}</description>
+  <category>dog</category>
+  <guid>https://pankid.github.io/posts/猫狗日记/狗.html</guid>
+  <pubDate>Mon, 05 Oct 2026 11:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>{B4F502887207:/posts/南宁市公园/南宁市公园.html}</title>
+  <dc:creator>pankid </dc:creator>
+  <link>https://pankid.github.io/posts/南宁市公园/南宁市公园.html</link>
+  <description>{B4F502887207:/posts/南宁市公园/南宁市公园.html}</description>
+  <category>location</category>
+  <guid>https://pankid.github.io/posts/南宁市公园/南宁市公园.html</guid>
+  <pubDate>Sun, 13 Sep 2026 11:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>{B4F502887207:/posts/blog.html}</title>
+  <dc:creator>pankid </dc:creator>
+  <link>https://pankid.github.io/posts/blog.html</link>
+  <description>{B4F502887207:/posts/blog.html}</description>
+  <category>news</category>
+  <guid>https://pankid.github.io/posts/blog.html</guid>
+  <pubDate>Fri, 01 Aug 2025 01:00:00 GMT</pubDate>
+  <media:content url="https://cloudflare-imgbed-cea.pages.dev/file/img/1791046121592_Python.jpg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
