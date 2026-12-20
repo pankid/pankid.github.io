@@ -28,6 +28,7 @@ website:
   site-url: https://pankid.github.io
   description: "pankid的个人网站"
   favicon: images/wukong5-site.jpg
+  margin-header: subscribe.html
   search: 
     location: navbar
     type: textbox
