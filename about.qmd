@@ -1,6 +1,9 @@
 ---
 title: "pankid"
 image: images/wukong5.jpeg
+format:
+  html:
+    include-before-body: music-player.html
 
 about: 
   template: trestles
@@ -21,7 +24,9 @@ about:
       href: https://www.instagram.com
     - icon: mailbox
       text: Gmail
-      href: https://mail.google.com
+    - icon: mailbox-flag
+      text: pankid@pankid.cn
+      href: mailto:pankid@pankid.cn
 
 ---
 
@@ -29,7 +34,8 @@ about:
 
 ## 个人简介
 
-pankid
+pankid  
+来都来了，在上面放会儿歌听吧！
 
 ## 关注领域
 

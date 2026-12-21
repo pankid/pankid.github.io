@@ -28,7 +28,8 @@ website:
   site-url: https://pankid.github.io
   description: "pankid的个人网站"
   favicon: images/wukong5-site.jpg
-  margin-header: subscribe.html
+  margin-header: subscribe-1.html
+  margin-footer: subscribe-2.html
   search: 
     location: navbar
     type: textbox
@@ -118,6 +119,9 @@ website:
       - icon: rss
         href: index.xml
         target: _blank
+      - icon: mailbox-flag
+        href: https://mail.pankid.cn
+        target: _blank
   
   sidebar: 
     - title: "Gallery"
@@ -172,7 +176,7 @@ format:
     link-external-newwindow: true
     link-external-icon: true
     # include-in-header: music-player.html
-    include-before-body: music-player.html
+    # include-before-body: music-player.html
     # include-after-body: music-player.html
 
     # include-after-body:
