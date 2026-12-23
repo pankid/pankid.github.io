@@ -1,0 +1,26 @@
+# pankid
+
+> pankid的个人网站
+
+## Pages
+
+- [Publications](https://pankid.github.io/publications.llms.md)
+- [pankid](https://pankid.github.io/index.llms.md)
+- [Welcome To My Blog](https://pankid.github.io/posts/blog.llms.md)
+- [Nature](https://pankid.github.io/posts/Nature/Nature.llms.md)
+- [狗](https://pankid.github.io/posts/猫狗日记/狗.llms.md)
+- [小猫悟空](https://pankid.github.io/gallery/pictures/小猫悟空.llms.md)
+- [videos](https://pankid.github.io/gallery/videos/videos.llms.md)
+- [pankid's Photography](https://pankid.github.io/gallery/photography/p1/p1.llms.md)
+- [南宁荔滨大道](https://pankid.github.io/gallery/photography/p1/荔滨大道.llms.md)
+- [Codes](https://pankid.github.io/codes.llms.md)
+- [Q&A](https://pankid.github.io/Q&A.llms.md)
+- [pankid](https://pankid.github.io/about.llms.md)
+- [南宁星湖路天桥](https://pankid.github.io/gallery/photography/p1/星湖路.llms.md)
+- [pankid's Photography](https://pankid.github.io/gallery/photography/p2/p2.llms.md)
+- [pankid's Photography](https://pankid.github.io/gallery/photography/photography.llms.md)
+- [Pictures](https://pankid.github.io/gallery/pictures/pictures.llms.md)
+- [help](https://pankid.github.io/help.llms.md)
+- [猫](https://pankid.github.io/posts/猫狗日记/猫.llms.md)
+- [南宁市公园list](https://pankid.github.io/posts/南宁市公园/南宁市公园.llms.md)
+- [Books](https://pankid.github.io/books.llms.md)
