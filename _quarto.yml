@@ -22,6 +22,7 @@ website:
     type: success
     position: below-navbar
   google-analytics: "G-CGSQJSRMXB"
+  llms-txt: true
 
   page-navigation: true
   title: "pankid"
