@@ -26,9 +26,9 @@
 
 你好你好你好你好你好
 
-([《中国社会状况综合调查：数据介绍及应用说明》 2024年](#ref-zhongguóshèhuìzhuàngkuàngzonghé2024))
+([《中国社会状况综合调查：数据介绍及应用说明》 2024年](#ref-zhongguóshèhuìzhuàngkuàngzonghé2024a))
 
-《中国社会状况综合调查：数据介绍及应用说明》 ([2024年](#ref-zhongguóshèhuìzhuàngkuàngzonghé2024))
+《财政社会学的起源、发展与启示》 ([2024年](#ref-cáizhèngshèhuìxuédeqiyuán2024))
 
 ### [Nature](posts/Nature/Nature.llms.md)
 
@@ -44,7 +44,7 @@ pankid
 
 1 字
 
-2026-12-23 星期三 16:41
+2026-12-24 星期四 15:08
 
 ### [猫](posts/猫狗日记/猫.llms.md)
 
@@ -60,7 +60,7 @@ pankid
 
 6 字
 
-2026-12-23 星期三 16:41
+2026-12-24 星期四 15:08
 
 ### [狗](posts/猫狗日记/狗.llms.md)
 
@@ -76,7 +76,7 @@ pankid
 
 6 字
 
-2026-12-23 星期三 16:41
+2026-12-24 星期四 15:08
 
 ### [南宁市公园list](posts/南宁市公园/南宁市公园.llms.md)
 
@@ -92,7 +92,7 @@ pankid
 
 52 字
 
-2026-12-23 星期三 16:41
+2026-12-24 星期四 15:08
 
 [![](https://cloudflare-imgbed-cea.pages.dev/file/img/1791046121592_Python.jpg)](posts/blog.llms.md)
 
@@ -110,10 +110,12 @@ pankid
 
 243 字
 
-2026-12-23 星期三 16:41
+2026-12-24 星期四 15:08
 
 回到顶部
 
 ## 参考文献
 
 《中国社会状况综合调查：数据介绍及应用说明》. 2024年. *社会研究方法评论* 5 (1): 116～40. <https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CCJD&dbname=CCJDLAST2&filename=FFPL202401005>.
+
+《财政社会学的起源、发展与启示》. 2024年. *社会学研究* 39 (1): 87～109, 228. <https://kns.cnki.net/KCMS/detail/detail.aspx?dbcode=CJFQ&dbname=CJFDLAST2024&filename=SHXJ202401005>.
