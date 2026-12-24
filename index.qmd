@@ -61,6 +61,6 @@ bibliography: references.bib
 
 你好你好你好你好你好
 
-[@zhongguóshèhuìzhuàngkuàngzonghé2024]
+[@zhongguóshèhuìzhuàngkuàngzonghé2024a]
 
-@zhongguóshèhuìzhuàngkuàngzonghé2024
+@cáizhèngshèhuìxuédeqiyuán2024
