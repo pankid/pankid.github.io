@@ -1,5 +1,61 @@
 [
   {
+    "objectID": "Q&A.html",
+    "href": "Q&A.html",
+    "title": "pankid",
+    "section": "",
+    "text": "回到顶部"
+  },
+  {
+    "objectID": "gallery/photography/p1/p1.html",
+    "href": "gallery/photography/p1/p1.html",
+    "title": "pankid’s Photography",
+    "section": "",
+    "text": "回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "P1",
+      "pankid's Photography"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/photography.html",
+    "href": "gallery/photography/photography.html",
+    "title": "pankid’s Photography",
+    "section": "",
+    "text": "具体拍摄的配置可以看pre演示文稿。\n我的相机设备是尼康ℤ6Ⅲ\n相机展示图可见img/尼康ℤ6Ⅲ",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "pankid's Photography"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/photography.html#creating-slides",
+    "href": "gallery/photography/photography.html#creating-slides",
+    "title": "pankid’s Photography",
+    "section": "Creating Slides",
+    "text": "Creating Slides\nIn markdown, slides are delineated using headings. For example, here is a simple slide show with two slides (each defined with a level 2 heading (##):\n---\ntitle: \"Habits\"\nauthor: \"John Doe\"\nformat: revealjs\n---\n\n## Getting up\n\n- Turn off alarm\n- Get out of bed\n\n## Going to sleep\n\n- Get in bed\n- Count sheep\nYou can also divide slide shows into sections with title slides using a level 1 heading (#). For example:\n---\ntitle: \"Habits\"\nauthor: \"John Doe\"\nformat: revealjs\n---\n\n# In the morning\n\n## Getting up\n\n- Turn off alarm\n- Get out of bed\n\n## Breakfast\n\n- Eat eggs\n- Drink coffee\n\n# In the evening\n\n## Dinner\n\n- Eat spaghetti\n- Drink wine\n\n## Going to sleep\n\n- Get in bed\n- Count sheep\nFinally, you can also delineate slides using horizontal rules (for example, if you have a slide without a title):\n---\ntitle: \"Habits\"\nauthor: \"John Doe\"\nformat: revealjs\n---\n\n- Turn off alarm\n- Get out of bed\n\n---\n\n- Get in bed\n- Count sheep\nThe examples above all use level 2 headings for slides and level 1 headings for sections/title slides. You can customize this using the slide-level option (See the Pandoc documentation on structuring the slide show for additional details.\n\nTitle Slide\nYou’ll notice in the above examples that a title slide is automatically created based on the title and author provided in the document YAML options. However, sometimes you don’t want an explicit title slide (e.g. if your first slide consists entirely of a background image). It’s perfectly valid to create a presentation without a title slide, just exclude the title and author options:\n---\nformat: revealjs\n---\n\n## Getting up\n\n- Turn off alarm\n- Get out of bed\n\n## Going to sleep\n\n- Get in bed\n- Count sheep",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "pankid's Photography"
+    ]
+  },
+  {
+    "objectID": "gallery/pictures/小猫悟空.html",
+    "href": "gallery/pictures/小猫悟空.html",
+    "title": "小猫悟空",
+    "section": "",
+    "text": "喀纳斯捡了一只狸花小猫\n图片出处：\n赵翁失亭 焉知非福 又是被臭喵感动的一天\n图片可见img/小猫悟空\n\n\n\n表 1: 小猫悟空\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Pictures",
+      "小猫悟空"
+    ]
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -27,109 +83,6 @@
     "text": "科研项目\n\n广东省自然科学基金委员会，面上项目，2023A1515012307，科创板IP0 定价效率研究，2023.1.1-2025.12.31，资助额：10 万元. 负责人：连玉君\n广东省自然科学基金委员会，面上项目，2020A1515011291，股权质押的风险传染与防范措施研究，2019.10.1-2022.9.30，资助额：10 万元. 已结项，主持\n国家自然科学基金委员会，面上项目，71672206，中国上市公司财务决策中的同群效应研究，2017.01-2020.12, 资助额：48 万元，结项申请，主持\n国家自然科学基金委员会，青年项目，71002056，中国上市公司流动性管理行为研究：动机、方式与经济后果，2011.01-2013.12，资助额：18 万元，已结项(评定为“优”)，主持\n国家税务总局委托项目，编号：10000-71210549，“基于随机边界分析的税收流失率估算研究”，2016/09-2017/09, 资助额：20 万, 已结项。\n广东省省委宣传部，广东省社科规划项目，LLYJ1313，打造“理论粤军”2013 年度重大现实问题研究招标课题“广东做大做强民营经济研究”，2014.01-2016.01，资助额：25 万元，已结项，主持\n广东省自然科学基金委员会，科技计划项目，2011B040400006，促进广东高新技术业和科技服务业协同发展的科技服务模式研究，2011.09-2012.08，资助额：20 万元，已结项，主持\n教育部人文社会科学研究基金青年项目“转型背景下中国上市公司投资效率研究”，(编号：09YJC790269)，2009.12-2012.12. 负责人: 连玉君. 资助额：5 万. (已结项)\n广东省自然科学基金项目“广东科技型企业研发模式和研发效率研究”，（9451027501002497），2009.10-2011.10. 负责人: 连玉君. 资助额：3 万. (已结项)",
     "crumbs": [
       "Publications"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "pankid",
-    "section": "",
-    "text": "pankid4250@gmail.com\n  \n  \n    \n     pankid\n  \n  \n    \n     Google Scholar\n  \n  \n    \n     连享会\n  \n  \n    \n     CV\n  \n\n  \n  \n\n\n这里是pankid的个人主页。"
-  },
-  {
-    "objectID": "index.html#你好",
-    "href": "index.html#你好",
-    "title": "pankid",
-    "section": "你好",
-    "text": "你好\n你好你好你好你好你好"
-  },
-  {
-    "objectID": "index.html#你好-1",
-    "href": "index.html#你好-1",
-    "title": "pankid",
-    "section": "你好",
-    "text": "你好\n你好你好你好你好你好"
-  },
-  {
-    "objectID": "index.html#你好-2",
-    "href": "index.html#你好-2",
-    "title": "pankid",
-    "section": "你好",
-    "text": "你好\n你好你好你好你好你好\n(《中国社会状况综合调查：数据介绍及应用说明》 2024年)\n《财政社会学的起源、发展与启示》 (2024年)"
-  },
-  {
-    "objectID": "posts/blog.html",
-    "href": "posts/blog.html",
-    "title": "Welcome To My Blog",
-    "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\n\n\n\n\n\n注记\n\n\n\nNote that there are five types of callouts, including: note, warning, important, tip, and caution.\n\n\n\n\n\n\n\n\n警告\n\n\n\nCallouts provide a simple way to attract attention, for example, to this warning.\n\n\n\n\n\n\n\n\n重要\n\n\n\nThis is an important callout. You can use callouts to highlight important information in your posts.\n\n\n\n\n\n\n\n\n提示\n\n\n\nThis is an example of a callout with a title.\n\n\n\n\n\n\n\n\n注意\n\n\n\n\n\nThis is an example of a ‘folded’ caution callout that can be expanded by the user. You can use collapse=\"true\" to collapse it by default or collapse=\"false\" to make a collapsible callout that is expanded by default.\n\n\n\n\n\n\n\nPython\n\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts.\n我很喜欢猫，我的头像就是一只猫，我想养一只像这样的猫。\n\n\n关于这只猫，还有其他的图片，可以在Pictures中查看。\n\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Blogs",
-      "Posts",
-      "Welcome To My Blog"
-    ]
-  },
-  {
-    "objectID": "posts/Nature/Nature.html",
-    "href": "posts/Nature/Nature.html",
-    "title": "Nature",
-    "section": "",
-    "text": "《Nature》\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Blogs",
-      "Posts",
-      "Nature",
-      "Nature"
-    ]
-  },
-  {
-    "objectID": "gallery/pictures/小猫悟空.html",
-    "href": "gallery/pictures/小猫悟空.html",
-    "title": "小猫悟空",
-    "section": "",
-    "text": "喀纳斯捡了一只狸花小猫\n图片出处：\n赵翁失亭 焉知非福 又是被臭喵感动的一天\n图片可见img/小猫悟空\n\n\n\n表 1: 小猫悟空\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Pictures",
-      "小猫悟空"
-    ]
-  },
-  {
-    "objectID": "gallery/videos/videos.html",
-    "href": "gallery/videos/videos.html",
-    "title": "pankid",
-    "section": "",
-    "text": "回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Videos",
-      "Videos"
-    ]
-  },
-  {
-    "objectID": "gallery/photography/p1/p1.html",
-    "href": "gallery/photography/p1/p1.html",
-    "title": "pankid’s Photography",
-    "section": "",
-    "text": "回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "P1",
-      "pankid's Photography"
-    ]
-  },
-  {
-    "objectID": "gallery/photography/p1/荔滨大道.html",
-    "href": "gallery/photography/p1/荔滨大道.html",
-    "title": "南宁荔滨大道",
-    "section": "",
-    "text": "南宁荔滨大道\n拍摄于2026年10月3日。\n荔滨大道位于青秀区，照片可见 表 1。\n原图可见Photography/荔滨大道\n\n\n\n表 1: 荔滨大道\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "P1",
-      "南宁荔滨大道"
     ]
   },
   {
@@ -161,18 +114,30 @@
     "text": "2.1 先有个模特"
   },
   {
-    "objectID": "codes.html",
-    "href": "codes.html",
-    "title": "Codes",
+    "objectID": "posts/南宁市公园/南宁市公园.html",
+    "href": "posts/南宁市公园/南宁市公园.html",
+    "title": "南宁市公园list",
     "section": "",
-    "text": "Many of the links below will take you to content on GitHub (my github).\n\nlianxh：在 Stata 中快速搜索 lianxh.cn 推文并按指定格式输出\n\n连享会, 2020, ssc install lianxh：你想要的 Stata 都在这里\n连享会, 2023, 新版lianxh命令发布了！\n\nbdiff：组间系数差异检验\n\n李烨阳, 2023, Stata：自己动手做组间系数差异检验-bootstrap-bdiff.\n连玉君, 2020, Stata: 如何检验分组回归后的组间系数差异？.\n\nwinsor2：批量缩尾处理\n\n袁煜玲, 2021, winsor2：离群值和异常值的缩尾处理.\n\nihelp / wwwhelp\n\n连享会, 2024, ihelp: 快速打开Stata帮助文件PDF手册.\nChen Yongli, Lian Yujun*. Browse and cite Stata manuals easily: the wwwhelp command. Stata Journal, 2024, 24 (1): 161–168. -PDF-. 安装：ssc install ihelp, replace\n\ngetiref\n\n连玉君, 2024, getiref：快速获得文献的引文和PDF原文.\n\nsftt：双边随机边界模型\n\nLian Yujun, Chang Liu, Christopher F. Parmeter. Two-tier stochastic frontier analysis using Stata. Stata Journal, 2023, 23(1): 197-229. -Link-, -PDF-, Codes & Data, github. 安装：net install st0705.pkg, all replace\n\nhhi5：赫芬达尔指数\n\n连享会, 2020, Stata数据处理：赫芬达尔指数-(hhi5)-命令介绍\n\nxtbalance：非平衡面板 → 平衡面板\n\n吴雄, 2020, Stata数据处理：xtbalance-非平衡面板之转换.\n\n\n\n\n\n 回到顶部"
+    "text": "新秀公园\n南宁市江南公园\n金花茶公园\n邕江北岸公园\n邕江南岸江滨公园\n南宁市石门森林公园\n五象岭森林公园\n良凤江国家森林公园\n南宁市滨江公园\n五象湖公园\n花卉公园\n心圩江公园\n南宁市人民公园\n狮山公园\n南湖公园\n南宁青秀湖公园\n明月湖公园\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Blogs",
+      "Posts",
+      "南宁市公园",
+      "南宁市公园list"
+    ]
   },
   {
-    "objectID": "Q&A.html",
-    "href": "Q&A.html",
-    "title": "pankid",
+    "objectID": "posts/Nature/Nature.html",
+    "href": "posts/Nature/Nature.html",
+    "title": "Nature",
     "section": "",
-    "text": "回到顶部"
+    "text": "《Nature》\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Blogs",
+      "Posts",
+      "Nature",
+      "Nature"
+    ]
   },
   {
     "objectID": "about.html#个人简介",
@@ -201,88 +166,6 @@
     "title": "pankid",
     "section": "个人经历",
     "text": "个人经历\n\n2025~至今：工作（Work）\n2021~2025：大学（University）\n2018~2021：高中（High school）"
-  },
-  {
-    "objectID": "gallery/photography/p1/星湖路.html",
-    "href": "gallery/photography/p1/星湖路.html",
-    "title": "南宁星湖路天桥",
-    "section": "",
-    "text": "南宁星湖路天桥三角梅\n拍摄于2026年9月19日。 星湖路有两座天桥，照片可见 表 1。\n原图可见Photography/星湖路\n\n\n\n表 1: 星湖路天桥三角梅\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n这是表格标题\n\n\n表头1\n表头2\n\n\n\n\n\nvertical-align: top意思是可垂直居中\n\n\n\n\n\n\ntext-align: center\n\n\n\ntext-align: right\n\n\n\n\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "P1",
-      "南宁星湖路天桥"
-    ]
-  },
-  {
-    "objectID": "gallery/photography/p2/p2.html",
-    "href": "gallery/photography/p2/p2.html",
-    "title": "pankid’s Photography",
-    "section": "",
-    "text": "回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "P2",
-      "pankid's Photography"
-    ]
-  },
-  {
-    "objectID": "gallery/photography/photography.html",
-    "href": "gallery/photography/photography.html",
-    "title": "pankid’s Photography",
-    "section": "",
-    "text": "具体拍摄的配置可以看pre演示文稿。\n我的相机设备是尼康ℤ6Ⅲ\n相机展示图可见img/尼康ℤ6Ⅲ",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "pankid's Photography"
-    ]
-  },
-  {
-    "objectID": "gallery/photography/photography.html#creating-slides",
-    "href": "gallery/photography/photography.html#creating-slides",
-    "title": "pankid’s Photography",
-    "section": "Creating Slides",
-    "text": "Creating Slides\nIn markdown, slides are delineated using headings. For example, here is a simple slide show with two slides (each defined with a level 2 heading (##):\n---\ntitle: \"Habits\"\nauthor: \"John Doe\"\nformat: revealjs\n---\n\n## Getting up\n\n- Turn off alarm\n- Get out of bed\n\n## Going to sleep\n\n- Get in bed\n- Count sheep\nYou can also divide slide shows into sections with title slides using a level 1 heading (#). For example:\n---\ntitle: \"Habits\"\nauthor: \"John Doe\"\nformat: revealjs\n---\n\n# In the morning\n\n## Getting up\n\n- Turn off alarm\n- Get out of bed\n\n## Breakfast\n\n- Eat eggs\n- Drink coffee\n\n# In the evening\n\n## Dinner\n\n- Eat spaghetti\n- Drink wine\n\n## Going to sleep\n\n- Get in bed\n- Count sheep\nFinally, you can also delineate slides using horizontal rules (for example, if you have a slide without a title):\n---\ntitle: \"Habits\"\nauthor: \"John Doe\"\nformat: revealjs\n---\n\n- Turn off alarm\n- Get out of bed\n\n---\n\n- Get in bed\n- Count sheep\nThe examples above all use level 2 headings for slides and level 1 headings for sections/title slides. You can customize this using the slide-level option (See the Pandoc documentation on structuring the slide show for additional details.\n\nTitle Slide\nYou’ll notice in the above examples that a title slide is automatically created based on the title and author provided in the document YAML options. However, sometimes you don’t want an explicit title slide (e.g. if your first slide consists entirely of a background image). It’s perfectly valid to create a presentation without a title slide, just exclude the title and author options:\n---\nformat: revealjs\n---\n\n## Getting up\n\n- Turn off alarm\n- Get out of bed\n\n## Going to sleep\n\n- Get in bed\n- Count sheep",
-    "crumbs": [
-      "Gallery",
-      "Photography",
-      "pankid's Photography"
-    ]
-  },
-  {
-    "objectID": "gallery/pictures/pictures.html",
-    "href": "gallery/pictures/pictures.html",
-    "title": "Pictures",
-    "section": "",
-    "text": "回到顶部",
-    "crumbs": [
-      "Gallery",
-      "Pictures",
-      "Pictures"
-    ]
-  },
-  {
-    "objectID": "help.html",
-    "href": "help.html",
-    "title": "pankid",
-    "section": "",
-    "text": "回到顶部"
-  },
-  {
-    "objectID": "posts/南宁市公园/南宁市公园.html",
-    "href": "posts/南宁市公园/南宁市公园.html",
-    "title": "南宁市公园list",
-    "section": "",
-    "text": "新秀公园\n南宁市江南公园\n金花茶公园\n邕江北岸公园\n邕江南岸江滨公园\n南宁市石门森林公园\n五象岭森林公园\n良凤江国家森林公园\n南宁市滨江公园\n五象湖公园\n花卉公园\n心圩江公园\n南宁市人民公园\n狮山公园\n南湖公园\n南宁青秀湖公园\n明月湖公园\n\n\n\n\n 回到顶部",
-    "crumbs": [
-      "Blogs",
-      "Posts",
-      "南宁市公园",
-      "南宁市公园list"
-    ]
   },
   {
     "objectID": "books.html",
@@ -322,6 +205,123 @@
     "text": "Quarto book\n\n连玉君，2025，quarto book。\n\n这本书介绍了如何使用 Quarto+Github，编写在线笔记和教程。你无须申请域名，只需下载我提供的模版，添加你自己的书稿或笔记内容，运行后通过 github pages 发布你的书稿。整个流程只需要几个小时的时间就可以搞定。\n\n\n \n\n\n主页 || 课程 || 视频 || 推文 || 资料",
     "crumbs": [
       "Books"
+    ]
+  },
+  {
+    "objectID": "codes.html",
+    "href": "codes.html",
+    "title": "Codes",
+    "section": "",
+    "text": "Many of the links below will take you to content on GitHub (my github).\n\nlianxh：在 Stata 中快速搜索 lianxh.cn 推文并按指定格式输出\n\n连享会, 2020, ssc install lianxh：你想要的 Stata 都在这里\n连享会, 2023, 新版lianxh命令发布了！\n\nbdiff：组间系数差异检验\n\n李烨阳, 2023, Stata：自己动手做组间系数差异检验-bootstrap-bdiff.\n连玉君, 2020, Stata: 如何检验分组回归后的组间系数差异？.\n\nwinsor2：批量缩尾处理\n\n袁煜玲, 2021, winsor2：离群值和异常值的缩尾处理.\n\nihelp / wwwhelp\n\n连享会, 2024, ihelp: 快速打开Stata帮助文件PDF手册.\nChen Yongli, Lian Yujun*. Browse and cite Stata manuals easily: the wwwhelp command. Stata Journal, 2024, 24 (1): 161–168. -PDF-. 安装：ssc install ihelp, replace\n\ngetiref\n\n连玉君, 2024, getiref：快速获得文献的引文和PDF原文.\n\nsftt：双边随机边界模型\n\nLian Yujun, Chang Liu, Christopher F. Parmeter. Two-tier stochastic frontier analysis using Stata. Stata Journal, 2023, 23(1): 197-229. -Link-, -PDF-, Codes & Data, github. 安装：net install st0705.pkg, all replace\n\nhhi5：赫芬达尔指数\n\n连享会, 2020, Stata数据处理：赫芬达尔指数-(hhi5)-命令介绍\n\nxtbalance：非平衡面板 → 平衡面板\n\n吴雄, 2020, Stata数据处理：xtbalance-非平衡面板之转换.\n\n\n\n\n\n 回到顶部"
+  },
+  {
+    "objectID": "posts/blog.html",
+    "href": "posts/blog.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\n\n\n\n\n\n注记\n\n\n\nNote that there are five types of callouts, including: note, warning, important, tip, and caution.\n\n\n\n\n\n\n\n\n警告\n\n\n\nCallouts provide a simple way to attract attention, for example, to this warning.\n\n\n\n\n\n\n\n\n重要\n\n\n\nThis is an important callout. You can use callouts to highlight important information in your posts.\n\n\n\n\n\n\n\n\n提示\n\n\n\nThis is an example of a callout with a title.\n\n\n\n\n\n\n\n\n注意\n\n\n\n\n\nThis is an example of a ‘folded’ caution callout that can be expanded by the user. You can use collapse=\"true\" to collapse it by default or collapse=\"false\" to make a collapsible callout that is expanded by default.\n\n\n\n\n\n\n\nPython\n\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts.\n我很喜欢猫，我的头像就是一只猫，我想养一只像这样的猫。\n\n\n关于这只猫，还有其他的图片，可以在Pictures中查看。\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Blogs",
+      "Posts",
+      "Welcome To My Blog"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "pankid",
+    "section": "",
+    "text": "pankid4250@gmail.com\n  \n  \n    \n     pankid\n  \n  \n    \n     Google Scholar\n  \n  \n    \n     连享会\n  \n  \n    \n     CV\n  \n\n  \n  \n\n\n这里是pankid的个人主页。"
+  },
+  {
+    "objectID": "index.html#你好",
+    "href": "index.html#你好",
+    "title": "pankid",
+    "section": "你好",
+    "text": "你好\n你好你好你好你好你好"
+  },
+  {
+    "objectID": "index.html#你好-1",
+    "href": "index.html#你好-1",
+    "title": "pankid",
+    "section": "你好",
+    "text": "你好\n你好你好你好你好你好"
+  },
+  {
+    "objectID": "index.html#你好-2",
+    "href": "index.html#你好-2",
+    "title": "pankid",
+    "section": "你好",
+    "text": "你好\n你好你好你好你好你好\n(《中国社会状况综合调查：数据介绍及应用说明》 2024年)\n《财政社会学的起源、发展与启示》 (2024年)"
+  },
+  {
+    "objectID": "help.html",
+    "href": "help.html",
+    "title": "pankid",
+    "section": "",
+    "text": "回到顶部"
+  },
+  {
+    "objectID": "gallery/videos/videos.html",
+    "href": "gallery/videos/videos.html",
+    "title": "pankid",
+    "section": "",
+    "text": "回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Videos",
+      "Videos"
+    ]
+  },
+  {
+    "objectID": "gallery/pictures/pictures.html",
+    "href": "gallery/pictures/pictures.html",
+    "title": "Pictures",
+    "section": "",
+    "text": "回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Pictures",
+      "Pictures"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/p2/p2.html",
+    "href": "gallery/photography/p2/p2.html",
+    "title": "pankid’s Photography",
+    "section": "",
+    "text": "回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "P2",
+      "pankid's Photography"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/p1/荔滨大道.html",
+    "href": "gallery/photography/p1/荔滨大道.html",
+    "title": "南宁荔滨大道",
+    "section": "",
+    "text": "南宁荔滨大道\n拍摄于2026年10月3日。\n荔滨大道位于青秀区，照片可见 表 1。\n原图可见Photography/荔滨大道\n\n\n\n表 1: 荔滨大道\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "P1",
+      "南宁荔滨大道"
+    ]
+  },
+  {
+    "objectID": "gallery/photography/p1/星湖路.html",
+    "href": "gallery/photography/p1/星湖路.html",
+    "title": "南宁星湖路天桥",
+    "section": "",
+    "text": "南宁星湖路天桥三角梅\n拍摄于2026年9月19日。 星湖路有两座天桥，照片可见 表 1。\n原图可见Photography/星湖路\n\n\n\n表 1: 星湖路天桥三角梅\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n这是表格标题\n\n\n表头1\n表头2\n\n\n\n\n\nvertical-align: top意思是可垂直居中\n\n\n\n\n\n\ntext-align: center\n\n\n\ntext-align: right\n\n\n\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "Gallery",
+      "Photography",
+      "P1",
+      "南宁星湖路天桥"
     ]
   }
 ]
