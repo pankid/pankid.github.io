@@ -1,6 +1,6 @@
 ---
 title: "pankid"
-image: images/wukong5.jpeg
+image: assets/images/wukong5.jpeg
 format:
   html:
     include-before-body: music-player.html

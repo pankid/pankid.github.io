@@ -1,4 +1,4 @@
-![](images/wukong5.jpeg)
+![](assets/images/wukong5.jpeg)
 
 # pankid
 

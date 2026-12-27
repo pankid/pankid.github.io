@@ -1,6 +1,6 @@
 ---
 title: "pankid"
-image: images/wukong5.jpeg
+image: assets/images/wukong5.jpeg
 lang: zh
 page-layout: full
 title-block-banner: false

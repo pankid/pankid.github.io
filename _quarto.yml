@@ -28,7 +28,7 @@ website:
   title: "pankid"
   site-url: https://pankid.github.io
   description: "pankid的个人网站"
-  favicon: images/wukong5-site.jpg
+  favicon: assets/images/wukong5-site.jpg
   margin-header: subscribe-1.html
   margin-footer: subscribe-2.html
   search: 
@@ -52,7 +52,7 @@ website:
       Made with [Quarto](https://quarto.org)<br>
 
   navbar: 
-    logo: images/wukong5.jpeg
+    logo: assets/images/wukong5.jpeg
     background: primary
     pinned: true
     search: true
